@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment Booking Form</title>
+</head>
+<body>
+
+    <h2>Appointment Booking Form</h2>
+
+    <form action="#" method="post">
+
+        <!-- Personal Information Section -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Patient Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label>Patient Type:</label><br>
+            <input type="radio" id="new" name="patient_type" value="New Patient" required>
+            <label for="new">New Patient</label>
+
+            <input type="radio" id="returning" name="patient_type" value="Returning Patient">
+            <label for="returning">Returning Patient</label><br><br>
+            
+            <label for="insurance">Insurance Available</label>
+            <input type="checkbox" id="insurance" name="insurance">
+
+        </fieldset>
+
+        <br>
+
+        <!-- Appointment Information Section -->
+        <fieldset>
+            <legend>Appointment Information</legend>
+
+            <label for="doctor">Preferred Doctor:</label><br>
+            <select id="doctor" name="doctor" required>
+                <option value="">-- Select Doctor --</option>
+                <option value="Dr. Rose">Dr. Rose</option>
+                <option value="Dr. Chisom">Dr. Chisom</option>
+                <option value="Dr. Richard">Dr. Richard</option>
+                <option value="Dr. Ogbonnaya">Dr. Ogbonnaya</option>
+                <option value="Dr. Bernice">Dr. Bernice</option>
+            </select><br><br>
+
+            <label for="appointment_date">Appointment Date:</label><br>
+            <input type="date" id="appointment_date" name="appointment_date" required><br><br>
+
+            <label for="appointment_time">Appointment Time:</label><br>
+            <input type="time" id="appointment_time" name="appointment_time" required><br><br>
+
+            <label for="reason">Reason for Visit:</label><br>
+            <textarea id="reason" name="reason" rows="4" cols="40" required></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Book Appointment">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
